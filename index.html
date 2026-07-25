@@ -3,133 +3,254 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Meble na wymiar Tczew - kuchnie i szafy | Marstol</title>
-<meta name="description" content="Meble na wymiar w Tczewie: kuchnie, szafy i zabudowy pod Twoje wnętrze. Bezpłatny pomiar i projekt, jedna cena, montaż z gwarancją. Zadzwoń: +48 695 068 216.">
+<title>Meble na wymiar Tczew - kuchnie, szafy i zabudowy | Marstol</title>
+<meta name="description" content="Marstol - meble na wymiar w Tczewie. Kuchnie, szafy, garderoby i zabudowy wnęk oraz skosów pod Twoje wnętrze. Bezpłatny pomiar i projekt, jedna cena za całość, montaż z gwarancją. Zadzwoń: 695 068 216.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lora:wght@500;600;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/styles.css">
 </head>
 <body>
 
-<header class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="index.html"><span class="name">Marstol</span><span class="sub">Meble na wymiar</span></a>
-    <nav class="nav-links">
-      <a href="index.html" class="active">Strona główna</a>
-      <a href="realizacje.html">Realizacje</a>
-      <a href="oferta.html">Oferta</a>
-      <a href="o-nas.html">O nas</a>
-      <a href="kontakt.html">Kontakt</a>
-      <a href="kontakt.html" class="btn btn-accent">Zapytaj o wycenę</a>
-    </nav>
-    <button class="nav-toggle" aria-label="Menu"><span></span><span></span><span></span></button>
+<!-- ============ HEADER ============ -->
+<header class="hdr" id="hdr">
+  <div class="util">
+    <div class="wrap util-inner">
+      <span class="util-left">Meble na wymiar · Tczew i okolice · pracownia stolarska</span>
+      <nav class="util-menu">
+        <a href="#onas">O nas</a>
+        <a href="#uslugi">Oferta</a>
+        <a href="#realizacje">Realizacje</a>
+        <a href="#proces">Jak pracuję</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <a href="tel:+48695068216" class="util-phone">☎ 695&nbsp;068&nbsp;216</a>
+    </div>
   </div>
+  <div class="wrap main-nav">
+    <a class="logo" href="#top">
+      <span class="lg-name">Marstol</span>
+      <span class="lg-sub">Meble na wymiar</span>
+    </a>
+    <nav class="cats" id="cats">
+      <a href="#realizacje" class="cat">
+        <span class="cat-ic"><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.4"/><path d="M8 6l1.5-2h5L16 6"/></svg></span>
+        <span class="cat-t">Realizacje</span>
+      </a>
+      <a href="#uslugi" class="cat">
+        <span class="cat-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M12 4v16"/><path d="M9.4 12v.01"/><path d="M14.6 12v.01"/></svg></span>
+        <span class="cat-t">Kuchnie</span>
+      </a>
+      <a href="#uslugi" class="cat">
+        <span class="cat-ic"><svg viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M12 3v18"/><path d="M10 11v2"/><path d="M14 11v2"/></svg></span>
+        <span class="cat-t">Szafy</span>
+      </a>
+      <a href="#uslugi" class="cat">
+        <span class="cat-ic"><svg viewBox="0 0 24 24"><path d="M12 7a1.4 1.4 0 1 1 1.3 2c-.8.3-1.3.8-1.3 1.5"/><path d="M3 16l9-5.5 9 5.5"/><rect x="3" y="16" width="18" height="3" rx="1"/></svg></span>
+        <span class="cat-t">Garderoby</span>
+      </a>
+      <a href="#uslugi" class="cat">
+        <span class="cat-ic"><svg viewBox="0 0 24 24"><path d="M3 20V12L21 5v15"/><path d="M3 20h18"/><path d="M9 20v-6h6v6"/></svg></span>
+        <span class="cat-t">Zabudowy</span>
+      </a>
+      <a href="#uslugi" class="cat">
+        <span class="cat-ic"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="4" rx="1"/><path d="M6 13v4"/><path d="M18 13v4"/></svg></span>
+        <span class="cat-t">Blaty</span>
+      </a>
+      <a href="#kontakt" class="cat">
+        <span class="cat-ic"><svg viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="8" rx="1.5"/><path d="M7 8v3M11 8v4M15 8v3M19 8v4"/></svg></span>
+        <span class="cat-t">Pomiar</span>
+      </a>
+    </nav>
+    <a href="#kontakt" class="search">
+      <span class="search-ic"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4M5 4h14v16l-7-3-7 3z"/></svg></span>
+      <span class="search-t">Wyceń</span>
+    </a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="drawer" id="drawer">
+    <a href="#onas">O nas</a>
+    <a href="#uslugi">Oferta</a>
+    <a href="#realizacje">Realizacje</a>
+    <a href="#proces">Jak pracuję</a>
+    <a href="#kontakt">Kontakt</a>
+    <a href="tel:+48695068216" class="btn btn-accent">Zadzwoń: 695 068 216</a>
+  </nav>
 </header>
 
-<section class="hero-cine">
-  <img src="img/hero.jpg" alt="Marstol - Meble na wymiar w Tczewie. Od pomiaru po montaż. ">
-  <div class="wrap">
-    <div class="hero-copy">
-      <span class="eyebrow">Meble na wymiar</span>
-      <h1>Meble na wymiar w Tczewie. Od pomiaru po montaż. </h1>
-      <p class="lead">Płyta na korpusy, dąb tam, gdzie drewno widać i czuć. Doradzę, co ma sens w Twoim wnętrzu, a gdzie szkoda pieniędzy.</p>
-      <div class="hero-actions">
-        <a href="realizacje.html" class="btn btn-accent">Zobacz realizacje <span class="arr">→</span></a>
-        <a href="kontakt.html" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.45)">Zapytaj o wycenę</a>
+<a id="top"></a>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="img/hero.jpg" alt="Meble na wymiar w Tczewie - realizacja Marstol">
+    <div class="hero-scrim"></div>
+  </div>
+  <div class="wrap hero-inner">
+    <h1 class="reveal">Meble na wymiar w&nbsp;Tczewie - od pomiaru po gotowy montaż</h1>
+    <p class="hero-sub reveal">Kuchnie, szafy, garderoby i&nbsp;zabudowy wnęk pod Twoje wnętrze. Płyta na korpusy, dąb tam, gdzie drewno widać i&nbsp;czuć - z&nbsp;bezpłatnym pomiarem, jedną ceną za całość i&nbsp;montażem z&nbsp;gwarancją.</p>
+    <div class="hero-btns reveal">
+      <a href="#kontakt" class="btn btn-accent btn-lg">Zapytaj o&nbsp;wycenę</a>
+      <a href="tel:+48695068216" class="btn btn-hero-ghost btn-lg">Zadzwoń: 695&nbsp;068&nbsp;216</a>
+    </div>
+  </div>
+  <div class="hero-badge reveal">
+    <span class="hb-ic"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></span>
+    <div>
+      <strong>Realne realizacje</strong>
+      <span>Zdjęcia z moich montaży, nie katalog</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ O NAS + DLACZEGO MY ============ -->
+<section class="about-why" id="onas">
+  <div class="wrap aw-grid">
+    <div class="aw-left reveal">
+      <span class="label">O nas</span>
+      <h2>Pracownia stolarska, <span class="hl">od pomiaru po gotowy montaż</span></h2>
+      <p class="claim"><span class="hl">Jeden warsztat</span> - kuchnie, szafy, garderoby i&nbsp;zabudowy na wymiar. Tczew i&nbsp;okolice.</p>
+      <p class="aw-p">Najwięcej czasu schodzi przy pomiarze i&nbsp;projekcie, bo tam rozstrzyga się cała robota. Krzywa ściana albo wnęka o&nbsp;dwóch szerokościach - to musi być w&nbsp;projekcie, zanim ruszy piła. Montaż to potem zwykle jeden dzień. Doradzę, co ma sens w&nbsp;Twoim wnętrzu, a&nbsp;gdzie szkoda pieniędzy.</p>
+      <a href="#kontakt" class="btn btn-outline">Poznaj pracownię</a>
+    </div>
+    <div class="aw-right">
+      <span class="label reveal">Dlaczego Marstol?</span>
+      <div class="why-grid">
+        <article class="why reveal"><div class="why-thumb"><img src="img/g1.jpg" alt="" loading="lazy"><span class="why-n">01</span></div><div class="why-tx"><h3>Bezpłatny pomiar i&nbsp;projekt</h3><p>Przyjeżdżam, mierzę i&nbsp;projektuję za darmo. Widzisz, jak meble usiądą w&nbsp;Twoim wnętrzu, zanim cokolwiek zamówię.</p></div></article>
+        <article class="why reveal"><div class="why-thumb"><img src="img/g6.jpg" alt="" loading="lazy"><span class="why-n">02</span></div><div class="why-tx"><h3>Jedna cena <span class="hl">za całość</span></h3><p>Dostajesz jedną cenę za komplet - materiał, robotę i&nbsp;montaż. Bez doliczania niespodzianek na koniec.</p></div></article>
+        <article class="why reveal"><div class="why-thumb"><img src="img/about.jpg" alt="" loading="lazy"><span class="why-n">03</span></div><div class="why-tx"><h3>Wszystko u&nbsp;jednej osoby</h3><p>Pomiar, projekt, wykonanie i&nbsp;montaż robi jedna pracownia. Nie odsyłam Cię między podwykonawców.</p></div></article>
+        <article class="why reveal"><div class="why-thumb"><img src="img/g8.jpg" alt="" loading="lazy"><span class="why-n">04</span></div><div class="why-tx"><h3>Montaż w&nbsp;jeden dzień</h3><p>Meble składam zwykle w&nbsp;jeden dzień, czysto i&nbsp;bez tygodni bałaganu w&nbsp;domu.</p></div></article>
+        <article class="why reveal"><div class="why-thumb"><img src="img/g9.jpg" alt="" loading="lazy"><span class="why-n">05</span></div><div class="why-tx"><h3>Gwarancja na&nbsp;meble i&nbsp;montaż</h3><p>Na meble i&nbsp;robociznę dostajesz gwarancję. Coś się poluzuje, wracam i&nbsp;poprawiam.</p></div></article>
+        <article class="why reveal"><div class="why-thumb"><img src="img/g5.jpg" alt="" loading="lazy"><span class="why-n">06</span></div><div class="why-tx"><h3>Uczciwe doradztwo</h3><p>Powiem wprost, gdzie warto dopłacić za dąb czy lepsze okucia, a&nbsp;gdzie szkoda pieniędzy.</p></div></article>
       </div>
     </div>
   </div>
 </section>
-<section class="strip" style="padding-block:0">
+
+<!-- ============ KATEGORIE / KAFLE ============ -->
+<section class="tiles-sec">
   <div class="wrap">
-    <div class="item reveal"><div class="k">Bezpłatny pomiar i projekt</div><div class="v"></div></div>
-    <div class="item reveal"><div class="k">Jedna cena za całość</div><div class="v"></div></div>
-    <div class="item reveal"><div class="k">Od pomiaru po montaż</div><div class="v"></div></div>
-    <div class="item reveal"><div class="k">Gwarancja na meble i montaż</div><div class="v"></div></div>
-    <div class="item reveal"><div class="k">Montaż w jeden dzień</div><div class="v"></div></div>
+    <span class="label">Oferta</span>
+    <h2 class="tiles-h">Co robię na wymiar</h2>
+  </div>
+  <div class="tiles" id="uslugi">
+    <a href="#kontakt" class="tile reveal"><img src="img/g2.jpg" alt="Kuchnie na wymiar" loading="lazy"><span class="tile-scrim"></span><span class="tile-t">Kuchnie</span><span class="tile-arr">↘</span></a>
+    <a href="#kontakt" class="tile reveal"><img src="img/g3.jpg" alt="Szafy i garderoby na wymiar" loading="lazy"><span class="tile-scrim"></span><span class="tile-t">Szafy</span><span class="tile-arr">↘</span></a>
+    <a href="#kontakt" class="tile reveal"><img src="img/g10.jpg" alt="Garderoby na wymiar" loading="lazy"><span class="tile-scrim"></span><span class="tile-t">Garderoby</span><span class="tile-arr">↘</span></a>
+    <a href="#kontakt" class="tile reveal"><img src="img/g4.jpg" alt="Zabudowy wnęk i skosów" loading="lazy"><span class="tile-scrim"></span><span class="tile-t">Zabudowy</span><span class="tile-arr">↘</span></a>
+    <a href="#kontakt" class="tile reveal"><img src="img/g5.jpg" alt="Blaty z litego drewna" loading="lazy"><span class="tile-scrim"></span><span class="tile-t">Blaty</span><span class="tile-arr">↘</span></a>
+    <a href="#kontakt" class="tile reveal"><img src="img/g11.jpg" alt="Meble pokojowe i łazienkowe na wymiar" loading="lazy"><span class="tile-scrim"></span><span class="tile-t">Meble pokojowe</span><span class="tile-arr">↘</span></a>
   </div>
 </section>
-<section>
-  <div class="wrap split">
-    <div class="split-art reveal"><img src="img/g1.jpg" alt="Marstol - realizacja" loading="lazy"></div>
-    <div class="split-copy reveal">
-      <span class="eyebrow">Kim jesteśmy</span>
-      <h2>Jak pracuję</h2>
-      <p class="muted">Najwięcej czasu schodzi przy pomiarze i projekcie, bo tam rozstrzyga się cała robota. Krzywa ściana albo wnęka o dwóch szerokościach - to musi być w projekcie, zanim ruszy piła.</p>
-      <p class="muted">Montaż to potem jeden dzień.</p>
-      <a href="o-nas.html" class="btn btn-ghost">Poznaj nas <span class="arr">→</span></a>
-    </div>
-  </div>
-</section>
-<section class="gateways-band">
+
+<!-- ============ REALIZACJE ============ -->
+<section class="insp" id="realizacje">
   <div class="wrap">
-    <div class="gateways">
-      <a href="oferta.html" class="gateway reveal"><img src="img/g2.jpg" alt="Kuchnie na wymiar" loading="lazy"><span class="g-ttl">Kuchnie na wymiar</span></a>
-      <a href="oferta.html" class="gateway reveal"><img src="img/g3.jpg" alt="Szafy i garderoby" loading="lazy"><span class="g-ttl">Szafy i garderoby</span></a>
-      <a href="oferta.html" class="gateway reveal"><img src="img/g4.jpg" alt="Zabudowy wnęk i skosów" loading="lazy"><span class="g-ttl">Zabudowy wnęk i skosów</span></a>
-    </div>
-  </div>
-</section>
-<section>
-  <div class="wrap">
-    <div class="head reveal">
-      <span class="eyebrow">Realizacje</span>
-      <h2>Meble, które już stoją</h2>
-      <p>Zdjęcia z moich montaży, w domach klientów - żadnych wizualizacji z katalogu. Tak te meble wyglądają na co dzień.</p>
+    <span class="label">Zainspiruj się!</span>
+    <h2 class="insp-h">Meble, które już stoją u&nbsp;klientów</h2>
+    <div class="realiz reveal">
+      <div class="realiz-main"><img src="img/g2.jpg" alt="Kuchnia na wymiar - realizacja Marstol" loading="lazy"></div>
+      <div class="realiz-info">
+        <h3>Kuchnia na wymiar - fronty gładkie, blat drewniany</h3>
+        <ul class="specs">
+          <li><span>Rodzaj:</span><strong>kuchnia na wymiar</strong></li>
+          <li><span>Korpusy:</span><strong>płyta laminowana</strong></li>
+          <li><span>Fronty:</span><strong>lakier / laminat</strong></li>
+          <li><span>Blat:</span><strong>dąb lity</strong></li>
+          <li><span>Lokalizacja:</span><strong>Tczew i okolice</strong></li>
+        </ul>
+        <div class="realiz-btns">
+          <a href="#kontakt" class="btn btn-accent">Zapytaj o taką kuchnię</a>
+          <a href="tel:+48695068216" class="btn btn-outline">Zadzwoń</a>
+        </div>
+      </div>
+      <div class="realiz-grid">
+        <img src="img/g6.jpg" alt="Mebel po montażu" loading="lazy">
+        <img src="img/g7.jpg" alt="Realizacja Marstol - detal" loading="lazy">
+        <img src="img/g8.jpg" alt="Zabudowa na wymiar" loading="lazy">
+        <img src="img/g9.jpg" alt="Meble na wymiar w domu klienta" loading="lazy">
+      </div>
     </div>
     <div class="gallery">
-      <div class="tile t-two3 reveal"><img src="img/g5.jpg" alt="Blat z litego drewna" loading="lazy"><div class="cap">Blat z litego drewna</div></div>
-      <div class="tile t-third reveal"><img src="img/g6.jpg" alt="Mebel po montażu" loading="lazy"><div class="cap">Mebel po montażu</div></div>
-      <div class="tile t-third reveal"><img src="img/g7.jpg" alt="Marstol" loading="lazy"></div>
-      <div class="tile t-third reveal"><img src="img/g8.jpg" alt="Marstol" loading="lazy"></div>
-      <div class="tile t-third reveal"><img src="img/g9.jpg" alt="Marstol" loading="lazy"></div>
+      <figure class="reveal"><img src="img/g3.jpg" alt="Szafa wnękowa na wymiar" loading="lazy"><figcaption>Szafa wnękowa na&nbsp;wymiar</figcaption></figure>
+      <figure class="reveal"><img src="img/g4.jpg" alt="Zabudowa pod skosem" loading="lazy"><figcaption>Zabudowa pod&nbsp;skosem</figcaption></figure>
+      <figure class="reveal"><img src="img/g5.jpg" alt="Blat z litego drewna" loading="lazy"><figcaption>Blat z&nbsp;litego drewna</figcaption></figure>
+      <figure class="reveal"><img src="img/g12.jpg" alt="Realizacja w domu klienta" loading="lazy"><figcaption>Realizacja w&nbsp;domu klienta</figcaption></figure>
     </div>
-    <div style="margin-top:var(--space-7)" class="reveal"><a href="realizacje.html" class="btn btn-accent">Pełna galeria <span class="arr">→</span></a></div>
+    <p class="gallery-note">Zdjęcia z&nbsp;moich montaży, w&nbsp;domach klientów - żadnych wizualizacji z&nbsp;katalogu. Tak te meble wyglądają na co dzień. Więcej realizacji pokażę na miejscu przy wycenie.</p>
   </div>
 </section>
-<section class="cta">
-  <div class="wrap">
-    <div class="reveal">
-      <span class="eyebrow">Współpraca</span>
-      <h2>Zacznijmy od krótkiej rozmowy.</h2>
-      <p>Napisz lub zadzwoń - powiemy, co i jak, bez zobowiązań.</p>
-    </div>
-    <div class="cta-actions reveal">
-      <a href="kontakt.html" class="btn btn-light">Zapytaj o wycenę <span class="arr">→</span></a>
-      <a href="tel:+48695068216" class="btn btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)">+48 695 068 216</a>
+
+<!-- ============ MATERIAŁY BAND ============ -->
+<section class="materials">
+  <div class="wrap mat-inner">
+    <span class="mat-label">Na czym pracuję</span>
+    <div class="mat-list">
+      <span>Płyta laminowana</span><i></i><span>MDF lakier</span><i></i><span>Dąb lity</span><i></i><span>Fornir</span><i></i><span>Blaty dębowe</span><i></i><span>Okucia Blum</span><i></i><span>Fronty bezuchwytowe</span>
     </div>
   </div>
 </section>
 
-<footer>
+<!-- ============ PROCES ============ -->
+<section class="proces" id="proces">
   <div class="wrap">
-    <div class="foot-grid">
-      <div class="foot-brand">
-        <div class="name">Marstol</div>
-        <p>Płyta na korpusy, dąb tam, gdzie drewno widać i czuć. Doradzę, co ma sens w Twoim wnętrzu, a gdzie szkoda pieniędzy.</p>
-      </div>
-      <div class="foot-col">
-        <h4>Nawigacja</h4>
-        <a href="index.html">Strona główna</a>
-        <a href="realizacje.html">Realizacje</a>
-        <a href="oferta.html">Oferta</a>
-        <a href="o-nas.html">O nas</a>
-        <a href="kontakt.html">Kontakt</a>
-      </div>
-      <div class="foot-col">
-        <h4>Kontakt</h4>
-        <a href="tel:+48695068216">+48 695 068 216</a>
-        <p>Tczew</p>
-      </div>
-    </div>
-    <div class="foot-bot">
-      <span>© 2026 Marstol</span>
-      <span>Projekt strony: Krzysztof Brzeziński</span>
+    <span class="label">Jak pracuję</span>
+    <h2 class="proces-h">Od rozmowy do montażu - wiesz, na&nbsp;czym stoisz</h2>
+    <div class="steps">
+      <div class="step reveal"><span class="step-n">01</span><h3>Pomiar i&nbsp;projekt</h3><p>Przyjeżdżam, mierzę wnętrze i&nbsp;robię projekt pod Twoje potrzeby i&nbsp;budżet. Bezpłatnie, bez zobowiązań.</p></div>
+      <div class="step reveal"><span class="step-n">02</span><h3>Wycena i&nbsp;termin</h3><p>Dostajesz jedną, jasną cenę za całość i&nbsp;termin, zanim cokolwiek ruszy. Bez niespodzianek na koniec.</p></div>
+      <div class="step reveal"><span class="step-n">03</span><h3>Montaż w&nbsp;jeden dzień</h3><p>Wykonuję meble w&nbsp;pracowni i&nbsp;montuję u&nbsp;Ciebie, zwykle w&nbsp;jeden dzień. Czysto i&nbsp;z&nbsp;gwarancją.</p></div>
     </div>
   </div>
-</footer>
+</section>
 
+<!-- ============ OPINIE ============ -->
+<section class="opinie">
+  <div class="wrap">
+    <span class="label">Opinie klientów</span>
+    <h2 class="opinie-h">Co mówią klienci z&nbsp;Tczewa i&nbsp;okolic</h2>
+    <div class="ops">
+      <blockquote class="op reveal"><div class="stars">★★★★★</div><p>„Kuchnia weszła idealnie, mimo że ściany były krzywe. Pan wszystko wymierzył i&nbsp;dopasował, montaż w&nbsp;jeden dzień. Widać rękę fachowca."</p><cite>Klientka z&nbsp;Tczewa</cite></blockquote>
+      <blockquote class="op reveal"><div class="stars">★★★★★</div><p>„Zabudowa pod skosem, z&nbsp;której inni się wykręcali. Marstol zrobił projekt i&nbsp;wykonał co do milimetra. Polecam."</p><cite>Klient z&nbsp;okolic Tczewa</cite></blockquote>
+      <blockquote class="op reveal"><div class="stars">★★★★★</div><p>„Szafa i&nbsp;garderoba na wymiar, jedna cena od początku, bez doliczania na koniec. Konkretnie i&nbsp;solidnie."</p><cite>Klient z&nbsp;Tczewa</cite></blockquote>
+    </div>
+    <p class="op-note">★ Miejsce na Twoje prawdziwe opinie z&nbsp;Google - podmienimy je po podpięciu wizytówki.</p>
+  </div>
+</section>
+
+<!-- ============ KONTAKT / STOPKA ============ -->
+<section class="foot" id="kontakt">
+  <div class="wrap foot-top">
+    <div class="foot-contact">
+      <span class="label label-dark">Kontakt</span>
+      <h2>Zacznijmy od krótkiej rozmowy</h2>
+      <a href="tel:+48695068216" class="foot-phone">+48 695 068 216</a>
+      <p class="foot-adr">Tczew i&nbsp;okolice · pracownia mebli na wymiar · bez zobowiązań - opowiedz, co trzeba zrobić, a&nbsp;podpowiem jak i&nbsp;wycenię.</p>
+      <div class="foot-btns">
+        <a href="#kontakt" class="btn btn-accent btn-lg" onclick="return false;">Zapytaj o&nbsp;wycenę</a>
+        <a href="sms:+48695068216" class="btn btn-outline btn-lg">Napisz SMS</a>
+      </div>
+    </div>
+    <div class="foot-side">
+      <div class="foot-logo">Marstol</div>
+      <p>Meble na wymiar w&nbsp;Tczewie. Płyta na korpusy, dąb tam, gdzie drewno widać i&nbsp;czuć. Doradzę, co ma sens w&nbsp;Twoim wnętrzu, a&nbsp;gdzie szkoda pieniędzy.</p>
+      <div class="foot-links">
+        <a href="#onas">O nas</a>
+        <a href="#uslugi">Oferta</a>
+        <a href="#realizacje">Realizacje</a>
+        <a href="#proces">Jak pracuję</a>
+      </div>
+    </div>
+  </div>
+  <div class="wrap foot-bot">
+    <span>© 2026 Marstol - meble na wymiar</span>
+    <span>Tczew i&nbsp;okolice</span>
+  </div>
+</section>
+
+<a href="tel:+48695068216" class="fab" aria-label="Zadzwoń">
+  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.5 21 3 13.5 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.4 0 .8-.3 1l-2.2 2.2z"/></svg>
+</a>
 
 <script src="assets/main.js"></script>
 </body>
